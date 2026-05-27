@@ -1,0 +1,22 @@
+---
+import { skills } from '~/content/data';
+---
+<section id="skills" class="section">
+  <div class="container-x">
+    <h2 class="h-section">03 · Skills</h2>
+    <div class="mt-6 grid gap-6 sm:grid-cols-2">
+      {skills.map((group) => (
+        <div>
+          <h3 class="font-mono text-xs uppercase tracking-wider text-slate-500 dark:text-slate-500">
+            {group.title}
+          </h3>
+          <ul class="mt-3 flex flex-wrap gap-2">
+            {group.items.map((s) => (
+              <li class="chip">{s}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

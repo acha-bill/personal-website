@@ -1,0 +1,34 @@
+---
+import { experience } from '~/content/data';
+---
+<section id="experience" class="section">
+  <div class="container-x">
+    <h2 class="h-section">02 · Experience</h2>
+    <ol class="mt-6 space-y-10">
+      {experience.map((job) => (
+        <li class="relative border-l border-slate-200 pl-6 dark:border-slate-800">
+          <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full bg-accent ring-4 ring-white dark:ring-slate-950"></span>
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-semibold">
+              <span>{job.role}</span>
+              <span class="text-slate-400"> · </span>
+              {job.url ? (
+                <a class="link" href={job.url} target="_blank" rel="noopener noreferrer">{job.company}</a>
+              ) : (
+                <span>{job.company}</span>
+              )}
+            </h3>
+            <span class="font-mono text-xs text-slate-500 dark:text-slate-500">
+              {job.start} — {job.end}
+            </span>
+          </div>
+          <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-[15px]">
+            {job.highlights.map((h) => (
+              <li>{h}</li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+---
+import { education, languages } from '~/content/data';
+---
+<section id="education" class="section">
+  <div class="container-x">
+    <h2 class="h-section">04 · Education & Languages</h2>
+    <div class="mt-6 grid gap-6 sm:grid-cols-2">
+      <div>
+        <ul class="space-y-3">
+          {education.map((e) => (
+            <li>
+              <p class="font-semibold">{e.degree}</p>
+              <p class="text-sm text-slate-600 dark:text-slate-400">{e.school} · {e.location}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <ul class="space-y-2">
+          {languages.map((l) => (
+            <li class="text-sm">
+              <span class="font-semibold">{l.name}</span>
+              <span class="text-slate-500 dark:text-slate-500"> — {l.level}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
