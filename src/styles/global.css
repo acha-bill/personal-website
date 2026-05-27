@@ -31,7 +31,7 @@
     @apply mx-auto w-full max-w-3xl px-5 sm:px-6;
   }
   .section {
-    @apply py-16 sm:py-20 scroll-mt-20;
+    @apply py-10 sm:py-14 scroll-mt-20;
   }
   .h-section {
     @apply text-sm font-mono uppercase tracking-widest text-accent-deep dark:text-accent;

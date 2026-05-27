@@ -11,11 +11,16 @@ export type ExperienceEntry = {
 
 export type SkillGroup = { title: string; items: string[] };
 
+export type ExpertiseArea = {
+  title: string;
+  description: string;
+};
+
 export const profile = {
   name: 'Bill Acha',
   title: 'Senior Software Engineer',
   tagline:
-    'Backend engineer with 6+ years building high-performance, distributed systems in Go and Node.js — across distributed ledgers, fintech, and health tech.',
+    'Backend engineer with 8+ years building high-performance, distributed systems in Go and Node.js — across distributed ledgers, fintech, and health tech.',
   location: 'Mississauga, ON · Canada',
   email: 'achabill12@gmail.com',
   cvPath: 'cv.pdf',
@@ -26,7 +31,7 @@ export const profile = {
   ] satisfies Link[],
 };
 
-export const about = `Results-oriented software engineer with 6+ years of experience building scalable backend services and distributed systems. Deep expertise in Go and Node.js across decentralized storage networks, secure document signing, distributed ledger protocols, and fintech platforms. Passionate about performance, observability, and clean systems design.`;
+export const about = `Results-oriented software engineer with 8+ years of experience building scalable backend services and distributed systems. Deep expertise in Go and Node.js across decentralized storage networks, secure document signing, distributed ledger protocols, and fintech platforms. Passionate about performance, observability, and clean systems design.`;
 
 export const experience: ExperienceEntry[] = [
   {
@@ -77,7 +82,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Software Engineer · Consultant',
     start: 'Jan 2017',
     end: 'Present',
-    url: 'https://nkwa.app/',
+    url: 'https://mynkwa.com/',
     highlights: [
       'Designed scalable RESTful APIs with Node.js and NestJS powering secure savings and investments features.',
       'Led the full backend migration from legacy PHP to TypeScript/NestJS — 40% faster response times and far better maintainability.',
@@ -88,22 +93,79 @@ export const experience: ExperienceEntry[] = [
   },
 ];
 
+export const expertise: ExpertiseArea[] = [
+  {
+    title: 'Distributed systems',
+    description:
+      'Designing and shipping production peer-to-peer networks, consensus mechanisms, and replicated state. Built node software for IOTA v2 and decentralized storage on Ethereum Swarm — including gossip, libp2p transport, deterministic ordering, and Sybil-resistant reputation.',
+  },
+  {
+    title: 'Backend APIs & microservices',
+    description:
+      'Idiomatic Go and TypeScript services exposing REST and gRPC. Domain-driven boundaries, contract-first design, structured error handling, and async/event-driven workflows backed by Redis and message queues.',
+  },
+  {
+    title: 'Performance & reliability',
+    description:
+      'Profiling hot paths, redesigning data structures, and eliminating contention — landing wins like 14x IO throughput, 80% lower confirmation latency, and 50% faster uploads. Backpressure, rate-limiting, and adaptive congestion control under variable load.',
+  },
+  {
+    title: 'Data & storage',
+    description:
+      'Schema design and query tuning in PostgreSQL and MySQL for transactional workloads. Embedded KV stores (LevelDB), document stores (MongoDB), and caching layers (Redis) for low-latency access patterns.',
+  },
+  {
+    title: 'Cloud & DevOps',
+    description:
+      'Containerized services on AWS, GCP, and Azure with Docker and Kubernetes. GitHub Actions CI/CD with automated testing, security scanning, and zero-downtime deploys. Infra-as-code and observability baked in from day one.',
+  },
+  {
+    title: 'Observability & security',
+    description:
+      'Instrumentation with Prometheus, Grafana, Jaeger, and OpenTelemetry — cutting debugging time by 30%. Threat modeling, OWASP-aligned hardening, AML/anti-fraud controls, and qualified electronic signature (QES) workflows.',
+  },
+];
+
 export const skills: SkillGroup[] = [
   {
-    title: 'Backend',
-    items: ['Go', 'Node.js', 'NestJS', 'TypeScript', 'JavaScript', 'REST', 'gRPC', 'Microservices', 'WebAssembly', 'Testing', 'Security'],
+    title: 'Languages',
+    items: ['Go', 'TypeScript', 'JavaScript', 'Node.js', 'Python', 'SQL', 'Bash'],
   },
   {
-    title: 'DevOps & Infra',
-    items: ['AWS', 'GCP', 'Azure', 'Docker', 'Kubernetes', 'GitHub Actions', 'Git', 'Prometheus', 'Grafana', 'Jaeger'],
+    title: 'Frameworks & runtimes',
+    items: ['NestJS', 'Express', 'Gin', 'Echo', 'gRPC', 'Protocol Buffers', 'WebAssembly', 'libp2p'],
   },
   {
-    title: 'Databases',
-    items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'LevelDB'],
+    title: 'Databases & caching',
+    items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'LevelDB', 'BadgerDB'],
   },
   {
-    title: 'Frontend',
-    items: ['React', 'HTML', 'CSS'],
+    title: 'Cloud & infra',
+    items: ['AWS', 'GCP', 'Azure', 'Docker', 'Kubernetes', 'Terraform', 'Helm', 'NGINX'],
+  },
+  {
+    title: 'CI/CD & tooling',
+    items: ['GitHub Actions', 'Git', 'Make', 'pre-commit', 'Renovate', 'SonarQube'],
+  },
+  {
+    title: 'Observability',
+    items: ['Prometheus', 'Grafana', 'Jaeger', 'OpenTelemetry', 'Loki', 'Sentry'],
+  },
+  {
+    title: 'Messaging & streaming',
+    items: ['Kafka', 'RabbitMQ', 'NATS', 'Redis Streams', 'WebSockets'],
+  },
+  {
+    title: 'Practices',
+    items: [
+      'TDD',
+      'Domain-Driven Design',
+      'Event-driven architecture',
+      'Microservices',
+      'Code review',
+      'Mentoring',
+      'Technical writing',
+    ],
   },
 ];
 
