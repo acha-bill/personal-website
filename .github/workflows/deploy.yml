@@ -28,7 +28,7 @@ jobs:
           #   SITE: https://acha-bill.github.io
           #   BASE: /
           SITE: https://acha-bill.github.io
-          BASE: /personal-website/
+          BASE: /personal-website
 
   deploy:
     needs: build

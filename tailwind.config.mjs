@@ -6,14 +6,14 @@ export default {
     extend: {
       colors: {
         accent: {
-          DEFAULT: '#00ADD8', // Go cyan
-          soft: '#7FD9EC',
-          deep: '#007D9C',
+          DEFAULT: '#14718b',
+          soft: '#66c6db',
+          deep: '#0e566c',
         },
       },
       fontFamily: {
-        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        sans: ['ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       typography: {
         DEFAULT: { css: { maxWidth: 'none' } },

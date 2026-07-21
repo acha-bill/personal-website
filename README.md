@@ -5,7 +5,7 @@ Simple, mobile-responsive personal site with a backend-engineering focus. Built 
 ## Stack
 
 - **Astro 6** — static, zero JS by default
-- **Tailwind CSS 3** — utility styling, dark mode, mobile-first
+- **Tailwind CSS 3** — utility styling and mobile-first layout
 - **TypeScript** — typed content data model
 - **GitHub Actions** — auto-deploy on push to `main`
 
@@ -36,7 +36,7 @@ The shipped workflow at [`.github/workflows/deploy.yml`](./.github/workflows/dep
 
 ```yaml
 SITE: https://acha-bill.github.io
-BASE: /personal-website/
+BASE: /personal-website
 ```
 
 ### Option B — User site
@@ -61,7 +61,7 @@ BASE: /
 ```
 src/
 ├── content/data.ts        # profile, experience, skills, education
-├── components/            # Hero, About, Experience, Skills, Education, Contact, Nav
+├── components/            # Hero, Experience, Skills, Education, Contact, Nav
 ├── layouts/Base.astro     # html shell, meta, theme toggle
 ├── lib/url.ts             # base-aware URL helper
 ├── pages/index.astro      # single-page composition

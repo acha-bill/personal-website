@@ -1,57 +1,21 @@
 ---
 import { profile } from '~/content/data';
 ---
-<section id="contact" class="section">
-  <div class="container-x text-center">
-    <h2 class="h-section">05 · Contact</h2>
-    <h3 class="mt-4 text-3xl font-bold sm:text-4xl">Let's build something.</h3>
-    <p class="mx-auto mt-4 max-w-xl text-slate-600 dark:text-slate-400">
-      Open to senior backend roles and interesting distributed-systems problems. The quickest way to reach me is email.
-    </p>
-    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-      <a
-        href={`mailto:${profile.email}`}
-        class="inline-flex items-center rounded-md bg-accent px-5 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-accent-deep"
-      >
-        {profile.email}
-      </a>
-      <button
-        type="button"
-        id="copy-email"
-        data-email={profile.email}
-        class="inline-flex items-center rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:border-accent hover:text-accent-deep dark:border-slate-700 dark:text-slate-200 dark:hover:border-accent dark:hover:text-accent"
-        aria-label="Copy email to clipboard"
-      >
-        <span data-default>Copy</span>
-        <span data-copied class="hidden">Copied ✓</span>
-      </button>
+<footer class="site-footer" id="contact">
+  <div class="container footer-content">
+    <div>
+      <h2>Contact</h2>
+      <p>Email is the easiest way to reach me.</p>
+      <a class="email" href={`mailto:${profile.email}`}>{profile.email}</a>
     </div>
-    <ul class="mt-8 flex flex-wrap justify-center gap-5 text-sm font-mono">
-      {profile.links.map((l) => (
-        <li>
-          <a class="link" href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer">
-            {l.label} ↗
-          </a>
-        </li>
-      ))}
-    </ul>
-  </div>
-</section>
 
-<script>
-  const btn = document.getElementById('copy-email');
-  btn?.addEventListener('click', async () => {
-    const email = btn.getAttribute('data-email') ?? '';
-    try {
-      await navigator.clipboard.writeText(email);
-      btn.querySelector('[data-default]')?.classList.add('hidden');
-      btn.querySelector('[data-copied]')?.classList.remove('hidden');
-      setTimeout(() => {
-        btn.querySelector('[data-default]')?.classList.remove('hidden');
-        btn.querySelector('[data-copied]')?.classList.add('hidden');
-      }, 1800);
-    } catch (_) {
-      window.location.href = `mailto:${email}`;
-    }
-  });
-</script>
+    <div class="footer-meta">
+      <p>© {new Date().getFullYear()} {profile.name}</p>
+      <ul>
+        {profile.links.map((link) => (
+          <li><a href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</footer>
